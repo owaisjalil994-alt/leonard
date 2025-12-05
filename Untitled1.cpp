@@ -1,0 +1,10 @@
+jtydsddrehtr
+int main( )
+{
+	
+	
+	
+	
+	
+	
+}
